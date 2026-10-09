@@ -1,6 +1,6 @@
-# lcc wiki
+# lcc的wiki
 
-[工作树管理](https://github.com/mowangshuying/lcc/wiki/WorkTree_Manager)
+Hi! 欢迎来到lcc的wiki!
 
 
 
